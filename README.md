@@ -96,18 +96,24 @@ automotive-data-pipeline/
 
 ------------------------------------------------------------------------
 
-## Setup Instructions
+### Setup Instructions
 
-1. git clone https://github.com/1768SAIKUMAR/automotive-data-engineering-pipeline.git  
-cd automotive-data-pipeline
+1. Clone the repository
+git clone https://github.com/chintalasaikumarms-source/automotive-data-engineering-pipeline.git  
+cd automotive-data-engineering-pipeline
 
-2.  Install Dependencies pip install -r requirements.txt
+2. Install dependencies
+pip install -r requirements.txt
 
-3.  Create PostgreSQL Database createdb automotive_db
+3. Create PostgreSQL database
+createdb automotive_db
 
-4.  Run ETL Pipeline cd src python3 main.py
+4. Run ETL pipeline
+cd src  
+python3 main.py
 
-5.  Run Dashboard streamlit run app.py
+5. Run dashboard
+streamlit run dashboard/app.py
 
 ------------------------------------------------------------------------
 
