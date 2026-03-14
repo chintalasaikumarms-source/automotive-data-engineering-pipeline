@@ -98,8 +98,8 @@ automotive-data-pipeline/
 
 ## Setup Instructions
 
-1.  Clone Repository git clone `<repository-url>`{=html} cd
-    automotive-data-pipeline
+1. git clone https://github.com/1768SAIKUMAR/automotive-data-engineering-pipeline.git  
+cd automotive-data-pipeline
 
 2.  Install Dependencies pip install -r requirements.txt
 
